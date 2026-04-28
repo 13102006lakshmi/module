@@ -1,0 +1,11 @@
+# Python Program to Demonstrate Modules
+
+# Importing the built-in math module
+import math
+
+# Using functions from the math module
+number = 25
+
+print("Square root of", number, "is:", math.sqrt(number))
+print("Power of 2^5 is:", math.pow(2, 5))
+print("Value of pi is:", math.pi)
